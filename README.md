@@ -1,4 +1,4 @@
-```markdown
+
 # Superstore Sales Analysis – SQL Case Study
 
 ## Project Overview
@@ -125,4 +125,4 @@ Through this project, I practiced:
 ## Conclusion
 
 This case study demonstrates the use of SQL for analyzing a real-world retail dataset. It helped strengthen SQL querying skills while focusing on an important Data Analyst skill: **converting business questions into data-driven answers using SQL**.
-```
+
